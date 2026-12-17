@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "summary": {
+    "recordCount": 0,
+    "lessonDecisionCount": 0,
+    "brainClaimCount": 0,
+    "savedObservationCount": 0,
+    "inventoryVideoCount": 0,
+    "transcribedVideoCount": 0,
+    "noSpeechExtractedVideoCount": 0,
+    "byteVerifiedDuplicateGroups": 0,
+    "coveredVideoOccurrenceCount": 0,
+    "reviewedVideoCount": 0,
+    "transcriptionOnlyVideoCount": 0,
+    "transcribedHours": 0,
+    "transcriptSegmentCount": 0,
+    "brainParagraphCount": 0,
+    "unprocessedVideoCount": 0,
+    "primaryUnprocessedCount": 0,
+    "shortTechniqueCandidateCount": 0,
+    "categoryCounts": {
+      "reviewed_course": 0,
+      "reviewed_transcript": 0,
+      "primary_course_pending": 0,
+      "short_technique_pending": 0,
+      "alternate_edition_pending": 0,
+      "course_context_pending": 0,
+      "promotion_or_other_pending": 0,
+      "external_reference_pending": 0
+    },
+    "brainSourceSha256": "",
+    "brainOriginalVerified": false,
+    "sourceVersion": "public-source",
+    "limits": []
+  },
+  "records": [],
+  "sources": [],
+  "transcripts": [],
+  "brainParagraphs": []
+}

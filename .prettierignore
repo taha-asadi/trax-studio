@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-desktop
+artifacts
+release
+package-lock.json
+THIRD_PARTY_NOTICES.md
+tests/fixtures/
